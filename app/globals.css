@@ -1,4 +1,4 @@
-:root{--cream:#f4efe8;--paper:#faf6f0;--stripe:rgba(255,255,255,.38);--green:#2b211c;--green2:#4a3a30;--sage:#9a6b45;--ink:#1d1612;--mute:#85776b;--pad:clamp(20px,4vw,56px)}
+:root{--cream:#f4efe8;--paper:#faf6f0;--stripe:rgba(255,255,255,.38);--green:#2b211c;--green2:#4a3a30;--sage:#9a6b45;--ink:#1d1612;--mute:#6f6258;--sage-text:#7c5233;--pad:clamp(20px,4vw,56px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--paper);color:var(--ink);font-family:var(--f-body),system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55;overflow-x:hidden}
@@ -262,7 +262,7 @@ h1,h2{font-weight:500;line-height:.92;letter-spacing:-.01em;text-transform:upper
 .care h2,.faq h2,.dep h2,.atend h2{font-size:clamp(3rem,8vw,6.5rem)}
 .care-grid{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:clamp(30px,6vh,60px)}
 .care-grid li{border-top:1px solid var(--green);padding-top:16px}
-.care-grid li>span{font-size:.72rem;letter-spacing:.18em;color:var(--sage)}
+.care-grid li>span{font-size:.72rem;letter-spacing:.18em;color:var(--sage-text)}
 .care-grid h3{margin:8px 0;font-size:1.7rem;font-weight:600}
 .care-grid p{color:var(--mute);font-size:.95rem;max-width:42ch}
 .faq{background:var(--paper);padding:clamp(70px,12vh,130px) var(--pad)}

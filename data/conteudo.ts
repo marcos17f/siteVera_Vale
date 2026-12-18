@@ -12,7 +12,7 @@ export const cuidados: { titulo: string; texto: string }[] = [
 
 export const moissanite: { titulo: string; intro: string; pontos: string[] } = {
   titulo: "O que é moissanite?",
-  intro: "Descoberta em 1893 por Henri Moissan em um meteorito, a moissanite usada em joalheria é criada em laboratório. É composta por carbeto de silício e tem o maior índice de refração entre as pedras usadas em joalheria.",
+  intro: "Segundo a loja: descoberta em 1893 por Henri Moissan em um meteorito, a moissanite usada em joalheria é criada em laboratório. É composta por carbeto de silício e tem o maior índice de refração entre as pedras usadas em joalheria.",
   pontos: [
     "Brilho intenso, com mais “fogo” (a dispersão de luz colorida).",
     "Dureza 9,25 na escala Mohs: resiste muito bem a riscos.",

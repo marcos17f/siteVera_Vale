@@ -77,6 +77,10 @@ describe("conteúdo", () => {
     expect(ATENDIMENTO.texto.trim()).not.toBe("");
   });
 
+  test("afirmações sobre a moissanite são atribuídas à loja, não ditas como fato", () => {
+    expect(moissanite.intro.startsWith("Segundo a loja")).toBe(true);
+  });
+
   test("dúvidas não inventam garantia, prazo ou política", () => {
     const texto = faq.map((f) => `${f.pergunta} ${f.resposta}`).join(" ").toLowerCase();
     for (const palavra of ["garantia", "prazo", "dias úteis", "reembolso", "devolução"]) expect(texto).not.toContain(palavra);
