@@ -39,6 +39,7 @@ export default function Footer() {
       <div className="foot-word" aria-hidden>Vera Vale</div>
       <div className="foot-bar">
         <span>© {ano} Vera Vale Semijoias · Prata 925 · Moissanite · Pedras naturais · Enviamos para todo o Brasil</span>
+        <span>Desenvolvido por <b>MarcosLab</b></span>
         <a href="#topo">Voltar ao topo ↑</a>
       </div>
     </footer>

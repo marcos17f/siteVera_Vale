@@ -282,3 +282,4 @@ h1,h2{font-weight:500;line-height:.92;letter-spacing:-.01em;text-transform:upper
 .atend p{max-width:50ch}
 .atend-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
 @media(max-width:800px){.moiss{grid-template-columns:minmax(0,1fr)}.care-grid,.dep ul{grid-template-columns:minmax(0,1fr)}}
+.foot-bar b{font-weight:600;color:rgba(255,255,255,.85)}
